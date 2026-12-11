@@ -1,0 +1,13 @@
+# Node & OS
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Local SQLite runtime data
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
+
+# Build & release zip outputs (reproducible via `npm run build`)
+dist/
+release/

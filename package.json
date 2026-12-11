@@ -1,0 +1,26 @@
+{
+  "name": "aether-forge",
+  "version": "1.0.0",
+  "description": "Real-Time Computational Fluid Dynamics (CFD), Conjugate Heat Transfer, Structural FEA & SIMP Topology Optimization CAE Studio with CAD DXF/SVG Export",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server/app.mjs",
+    "build": "node build.mjs",
+    "test": "node --test tests/aether-forge.test.mjs",
+    "benchmark": "node cli.mjs --benchmark"
+  },
+  "keywords": [
+    "cfd",
+    "navier-stokes",
+    "fea",
+    "topology-optimization",
+    "simp",
+    "cad",
+    "dxf",
+    "simulation"
+  ],
+  "license": "MIT"
+}
